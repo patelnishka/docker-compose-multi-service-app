@@ -113,7 +113,7 @@ docker-compose-multi-service-app/
 ### 1. Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/patelnishka/docker-compose-multi-service-app
 ```
 
 ---
@@ -270,7 +270,7 @@ Through this project, I gained practical experience with:
 
 Aspiring Cloud & DevOps Engineer
 
-GitHub: https://github.com/patelnishka/docker-compose-multi-service-app
+GitHub: https://github.com/patelnishka
 
 ---
 
